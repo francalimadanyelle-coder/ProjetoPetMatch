@@ -1,0 +1,119 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f6fb;
+}
+
+/* HEADER */
+
+header{
+    background:linear-gradient(
+        135deg,
+        #4b2ca3,
+        #6a5acd,
+        #8ec5fc
+    );
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.15);
+}
+
+.logo{
+    color:white;
+    font-size:2rem;
+    font-weight:bold;
+}
+
+nav{
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    opacity:.8;
+}
+
+/* CONTEÚDO */
+
+main{
+    padding:40px;
+}
+
+main h1{
+    color:#4b2ca3;
+    margin-bottom:30px;
+}
+
+/* CARDS DOS PETS */
+
+.pets-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.pet-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.pet-card:hover{
+    transform:translateY(-8px);
+}
+
+.pet-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.pet-info{
+    padding:20px;
+}
+
+.pet-info h3{
+    color:#5b3cc4;
+    margin-bottom:10px;
+}
+
+.pet-info p{
+    color:#666;
+    margin-bottom:15px;
+}
+
+.pet-info button{
+    width:100%;
+    border:none;
+    padding:12px;
+    border-radius:12px;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    background:linear-gradient(
+        135deg,
+        #4b2ca3,
+        #6a5acd
+    );
+    transition:0.3s;
+}
+
+.pet-info button:hover{
+    transform:scale(1.03);
+}

@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Denúncias - PetMatch</title>
+<link rel="stylesheet" href="perfil.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">PetMatch</div>
+
+    <nav>
+        <a href="dashboard.html">🏠 Início</a>
+        <a href="matching.html">❤️ Matches</a>
+        <a href="cadastro_animal.html">➕ Cadastrar Animal</a>
+        <a href="denuncia.html">🚨 Denúncias</a>
+        <a href="perfil.html">👤 Perfil</a>
+        <a href="index.html">🚪 Sair</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="perfil-card">
+
+        <h2>🚨 Denúncia de Maus-Tratos</h2>
+
+        <p style="margin-top:10px;color:#666;">
+            Preencha as informações abaixo para registrar uma denúncia.
+        </p>
+
+        <br>
+
+        <input type="text" placeholder="Nome do denunciante">
+
+        <br>
+
+        <input type="text" placeholder="Local da ocorrência">
+
+        <br>
+
+        <select style="width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;">
+            <option>Selecione o tipo da denúncia</option>
+            <option>Maus-tratos</option>
+            <option>Abandono</option>
+            <option>Negligência</option>
+            <option>Violência Física</option>
+            <option>Outros</option>
+        </select>
+
+        <br>
+
+        <textarea
+            placeholder="Descreva detalhadamente o ocorrido"
+            style="width:100%;height:150px;padding:12px;border-radius:10px;border:1px solid #ccc;">
+        </textarea>
+
+        <br>
+
+        <label><strong>Anexar evidências (opcional)</strong></label>
+
+        <br><br>
+
+        <input type="file">
+
+        <br><br>
+
+        <button style="width:100%;">
+            🚨 Enviar Denúncia
+        </button>
+
+        <br><br>
+
+        <hr>
+
+        <br>
+
+        <h3>Já realizou uma denúncia?</h3>
+
+        <p style="margin-top:10px;color:#666;">
+            Consulte o andamento utilizando seu protocolo.
+        </p>
+
+        <br>
+
+        <a href="acompanhar_denuncia.html">
+            <button style="width:100%;">
+                Acompanhar Denúncia
+            </button>
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

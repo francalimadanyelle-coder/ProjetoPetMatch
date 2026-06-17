@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acompanhar Denúncia</title>
+<link rel="stylesheet" href="perfil.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">PetMatch</div>
+
+    <nav>
+        <a href="dashboard.html">🏠 Início</a>
+        <a href="matching.html">❤️ Matches</a>
+        <a href="cadastro_animal.html">➕ Cadastrar Animal</a>
+        <a href="denuncia.html">🚨 Denúncias</a>
+        <a href="perfil.html">👤 Perfil</a>
+        <a href="index.html">🚪 Sair</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="perfil-card">
+
+        <h2>📋 Consultar Denúncia</h2>
+
+        <br>
+
+        <input type="text" placeholder="Nome do denunciante">
+
+        <br>
+
+        <input type="text" placeholder="Protocolo da denúncia">
+
+        <br><br>
+
+        <button onclick="consultar()">Consultar</button>
+
+        <div id="resultado" style="display:none;margin-top:25px;">
+
+            <h3>Status da Denúncia</h3>
+
+            <br>
+
+            <p><strong>Protocolo:</strong> PM2026-001</p>
+
+            <p><strong>Status:</strong> Em análise</p>
+
+            <p><strong>Última atualização:</strong> 15/06/2026</p>
+
+            <p>
+                Sua denúncia foi recebida e encaminhada para os órgãos responsáveis.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+function consultar(){
+    document.getElementById("resultado").style.display = "block";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,160 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f6fb;
+}
+
+header{
+    background:linear-gradient(135deg,#3d1f91,#5b3cc4,#8ec5fc);
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-size:2rem;
+    font-weight:bold;
+}
+
+nav{
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.container{
+    padding:40px;
+}
+
+.perfil-card{
+    background:white;
+    max-width:500px;
+    margin:auto;
+    text-align:center;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.foto{
+    width:150px;
+    height:150px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid white;
+
+    box-shadow:
+        0 0 0 4px #6a5acd,
+        0 10px 20px rgba(0,0,0,0.2);
+
+    margin-bottom:20px;
+}
+
+.perfil-card p{
+    margin:10px 0;
+}
+
+.perfil-card button{
+    margin-top:20px;
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    color:white;
+    cursor:pointer;
+    background:linear-gradient(135deg,#5b3cc4,#8ec5fc);
+}
+
+.pets{
+    margin-top:20px;
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.pet{
+    width:220px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:.3s;
+    cursor:pointer;
+}
+
+.pet:hover{
+    transform:translateY(-5px);
+}
+
+.pet img{
+    width:100%;
+    height:150px;
+    object-fit:cover;
+}
+
+.pet h3{
+    margin-top:10px;
+    text-align:center;
+    color:#5b3cc4;
+}
+
+.pet p{
+    text-align:center;
+    padding-bottom:15px;
+    color:#666;
+}
+
+.btn-cadastrar{
+    display:inline-flex;
+
+    align-items:center;
+    justify-content:center;
+
+    gap:8px;
+
+    width:100%;
+
+    padding:15px;
+
+    margin-top:20px;
+
+    border-radius:15px;
+
+    background:linear-gradient(
+        135deg,
+        #4b2ca3,
+        #6a5acd
+    );
+
+    color:white;
+
+    font-size:16px;
+    font-weight:600;
+
+    text-decoration:none;
+
+    box-shadow:0 8px 20px rgba(75,44,163,0.35);
+
+    transition:.3s;
+}
+
+.btn-cadastrar:hover{
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(75,44,163,0.5);
+}

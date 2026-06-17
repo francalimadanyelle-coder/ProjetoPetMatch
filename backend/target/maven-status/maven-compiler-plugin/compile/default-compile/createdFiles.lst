@@ -1,0 +1,15 @@
+com\petmatch\model\User.class
+com\petmatch\repository\AnimalRepository.class
+com\petmatch\controller\AnimalController.class
+com\petmatch\controller\MatchController.class
+com\petmatch\PetmatchApplication.class
+com\petmatch\service\MatchingService.class
+com\petmatch\service\AnimalMatchDTO.class
+com\petmatch\model\Animal.class
+com\petmatch\controller\UserController.class
+com\petmatch\repository\UserRepository.class
+com\petmatch\model\Adocao.class
+com\petmatch\controller\DenunciaController.class
+com\petmatch\model\Denuncia.class
+com\petmatch\repository\DenunciaRepository.class
+com\petmatch\repository\AdocaoRepository.class
